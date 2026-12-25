@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — ScreenCrime</title>
+  <title>Privacy Policy — ScreenCrime (Android &amp; iOS)</title>
   <meta name="theme-color" content="#09090B" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
@@ -69,26 +69,39 @@
     a {
       color: #C6F432;
     }
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(198, 244, 50, 0.14);
+      color: #C6F432;
+      margin-right: 6px;
+    }
   </style>
 </head>
 <body>
   <main>
     <div class="brand">ScreenCrime</div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective date: December 22, 2026</p>
+    <p class="updated">Effective date: December 24, 2026 &nbsp;•&nbsp; Applies to Android &amp; iOS (iPhone)</p>
 
     <section>
       <h2>Summary: 100% On-Device Privacy</h2>
       <p>
         ScreenCrime is built to analyze your screen time and enforce your personal focus limits
-        <strong>strictly on your device</strong>. We do not operate tracking servers, do not require
-        an account, and never upload, sell, or share your app usage statistics.
+        <strong>strictly on your device</strong> on both Android and iPhone. We do not operate
+        tracking servers, do not require an account, show zero ads, and never upload, sell, or
+        share your app usage statistics.
       </p>
     </section>
 
     <section>
       <h2>1. Data Accessed on Your Device</h2>
-      <p>When you grant optional Android permissions, ScreenCrime reads the following strictly locally:</p>
+      <p><span class="pill">Android</span> When you grant optional Android permissions, ScreenCrime reads strictly locally:</p>
       <ul>
         <li>
           <strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>):</strong> Calculates foreground
@@ -105,31 +118,42 @@
           weekly recap notification on Sunday evenings.
         </li>
         <li>
-          <strong>Installed Launchable Apps:</strong> Discovered via standard launcher intents
+          <strong>Launchable Apps:</strong> Discovered via standard launcher intents
           (<code>ACTION_MAIN</code> / <code>CATEGORY_LAUNCHER</code>) solely so you can pick
           which apps to limit. ScreenCrime does <strong>not</strong> use
           <code>QUERY_ALL_PACKAGES</code> or <code>AccessibilityService</code>.
+        </li>
+      </ul>
+
+      <p style="margin-top: 16px;"><span class="pill">iOS / iPhone</span> When you grant optional Apple Screen Time authorization:</p>
+      <ul>
+        <li>
+          <strong>Family Controls &amp; Screen Time API (<code>FamilyControls</code>,
+          <code>ManagedSettings</code>, <code>DeviceActivityReport</code>):</strong> Generates
+          your weekly roast inside Apple's private sandboxed report extension and applies shields
+          to the apps or categories you choose. Apple's framework prevents raw app-usage logs from
+          leaving the device or being sent to our servers.
         </li>
       </ul>
     </section>
 
     <section>
       <h2>2. Data Never Collected</h2>
-      <p>ScreenCrime does <strong>not</strong> read, collect, or transmit:</p>
+      <p>ScreenCrime does <strong>not</strong> read, collect, or transmit on Android or iOS:</p>
       <ul>
-        <li>Messages, SMS, emails, photos, contacts, or passwords</li>
+        <li>Messages, SMS, iMessages, emails, photos, contacts, or passwords</li>
         <li>Keystrokes or on-screen text content</li>
         <li>Location history or microphone/camera streams</li>
-        <li>Advertising identifiers or behavioral analytics profiles</li>
+        <li>Advertising identifiers (IDFA / AAID) or behavioral analytics profiles</li>
       </ul>
     </section>
 
     <section>
       <h2>3. Shareable Story Cards</h2>
       <p>
-        When you tap <em>Share This Card to Stories</em>, ScreenCrime renders a PNG image into your
-        device's temporary cache folder and hands it to Android's native Share Sheet. Nothing is
-        uploaded anywhere unless you choose to share it through another app.
+        When you tap <em>Share This Card to Stories</em>, ScreenCrime renders a PNG image directly
+        on your device and hands it to the native Android or iOS Share Sheet. Nothing is uploaded
+        anywhere unless you choose to share it through another app.
       </p>
     </section>
 
@@ -138,18 +162,22 @@
       <p>
         Optional <strong>ScreenCrime Pro</strong> subscriptions
         (<code>screencrime_pro_monthly</code> and <code>screencrime_pro_yearly</code>) are
-        processed entirely by <strong>Google Play Billing</strong>. We do not receive or store
-        your payment card information or billing address. You can manage or cancel your
-        subscription anytime in <em>Google Play Store → Payments &amp; subscriptions → Subscriptions</em>.
+        processed entirely by <strong>Google Play Billing</strong> (Android) or
+        <strong>Apple App Store / StoreKit 2</strong> (iOS). We do not receive or store your
+        payment card information or billing address. You can manage or cancel anytime in:
       </p>
+      <ul>
+        <li><strong>Android:</strong> Google Play Store → Payments &amp; subscriptions → Subscriptions</li>
+        <li><strong>iPhone:</strong> Settings → Apple ID → Subscriptions</li>
+      </ul>
     </section>
 
     <section>
       <h2>5. Data Storage &amp; Deletion</h2>
       <p>
-        All rules, roast preferences, snooze timers, and settings are stored locally on your device
-        using Android DataStore. Uninstalling ScreenCrime or clearing app storage permanently
-        deletes all local data.
+        All rules, roast preferences, language selection, weekly trend totals, and settings are
+        stored locally on your device (Android DataStore / iOS <code>UserDefaults</code>).
+        Uninstalling ScreenCrime permanently deletes all local app data.
       </p>
     </section>
 
@@ -164,7 +192,7 @@
     <section>
       <h2>7. Contact</h2>
       <p>
-        Questions about this Privacy Policy? Email us at
+        Questions about this Privacy Policy for Android or iOS? Email us at
         <a href="mailto:screencrime007@gmail.com">screencrime007@gmail.com</a>.
       </p>
     </section>
